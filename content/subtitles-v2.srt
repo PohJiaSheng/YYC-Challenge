@@ -1,0 +1,182 @@
+1
+00:00:00,000 --> 00:00:02,700
+Imagine this.
+
+2
+00:00:02,700 --> 00:00:09,500
+ABC Sendirian Berhad gives its director, Mr Lee,
+an interest-free advance of one hundred and twenty thousand ringgit
+
+3
+00:00:09,500 --> 00:00:13,000
+from retained earnings.
+
+4
+00:00:13,000 --> 00:00:20,000
+It looks simple, but Malaysian tax law may still require
+ABC to recognise interest income.
+
+5
+00:00:20,000 --> 00:00:23,000
+To decide, ask three questions.
+
+6
+00:00:23,000 --> 00:00:26,600
+First: is Mr Lee a qualifying director?
+
+7
+00:00:26,600 --> 00:00:32,000
+He holds forty percent of ABC
+and meets the definition under our case assumptions.
+
+8
+00:00:32,000 --> 00:00:35,500
+Second: where did the money come from?
+
+9
+00:00:35,500 --> 00:00:42,000
+Retained earnings are internal funds,
+and ABC used internal funds entirely.
+
+10
+00:00:42,000 --> 00:00:45,000
+Third: was interest charged?
+
+11
+00:00:45,000 --> 00:00:46,600
+No.
+
+12
+00:00:46,600 --> 00:00:50,000
+Therefore, section one-forty-B
+deems interest income to ABC.
+
+13
+00:00:50,000 --> 00:00:52,500
+Now, the calculation.
+
+14
+00:00:52,500 --> 00:00:57,900
+I will use an illustrative Average Lending Rate
+of five percent.
+
+15
+00:00:57,900 --> 00:01:03,000
+In practice, ABC must use the actual monthly rates
+published by Bank Negara Malaysia.
+
+16
+00:01:03,000 --> 00:01:07,000
+The rule uses the outstanding balance
+at each month end.
+
+17
+00:01:07,000 --> 00:01:11,500
+From August to October, the balance is
+one hundred and twenty thousand ringgit.
+
+18
+00:01:11,500 --> 00:01:17,800
+One hundred and twenty thousand, multiplied by five percent,
+multiplied by one twelfth,
+
+19
+00:01:17,800 --> 00:01:22,000
+for three months,
+equals one thousand five hundred ringgit.
+
+20
+00:01:22,000 --> 00:01:27,000
+Mr Lee repays twenty thousand ringgit
+on the fifteenth of November.
+
+21
+00:01:27,000 --> 00:01:32,500
+The November and December balance therefore becomes
+one hundred thousand ringgit.
+
+22
+00:01:32,500 --> 00:01:38,500
+One hundred thousand, multiplied by five percent,
+multiplied by one twelfth,
+
+23
+00:01:38,500 --> 00:01:42,000
+for two months, equals eight hundred and thirty-three ringgit
+and thirty-three sen.
+
+24
+00:01:42,000 --> 00:01:48,800
+The total illustrative deemed interest is two thousand
+three hundred and thirty-three ringgit and thirty-three sen.
+
+25
+00:01:48,800 --> 00:01:56,000
+The repayment affects only the later month-end balances.
+It does not change the earlier calculation.
+
+26
+00:01:56,000 --> 00:01:58,500
+What are the consequences?
+
+27
+00:01:58,500 --> 00:02:04,000
+ABC includes the deemed interest in its
+Year of Assessment Twenty Twenty-Six company tax computation
+
+28
+00:02:04,000 --> 00:02:08,000
+and keeps the agreement, approvals, bank records
+and monthly loan schedule.
+
+29
+00:02:08,000 --> 00:02:14,500
+For Mr Lee, no taxable loan-interest employment benefit arises
+because ABC used internal funds.
+
+30
+00:02:14,500 --> 00:02:19,500
+With external borrowing, a taxable employment perquisite
+and payroll reporting could arise.
+
+31
+00:02:19,500 --> 00:02:22,000
+A later employment-related waiver
+could also be taxable.
+
+32
+00:02:22,000 --> 00:02:24,800
+My compliance checklist is TRACE:
+
+33
+00:02:24,800 --> 00:02:27,500
+T: Trace the funds.
+R: Review the borrower.
+
+34
+00:02:27,500 --> 00:02:30,500
+A: Apply the monthly calculation.
+C: Confirm employee-side issues.
+
+35
+00:02:30,500 --> 00:02:33,000
+E: Evidence and report the treatment.
+
+36
+00:02:33,000 --> 00:02:42,500
+A director's loan may look simple, but its tax result depends
+on who borrowed, where the money came from,
+
+37
+00:02:42,500 --> 00:02:46,000
+and the balance at each month end.
+
+38
+00:02:46,000 --> 00:02:49,200
+AI assisted with the structure
+and visual planning.
+
+39
+00:02:49,200 --> 00:02:51,861
+The tax conclusions were checked against
+the official HASiL public rulings shown on screen.

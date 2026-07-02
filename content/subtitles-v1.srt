@@ -1,0 +1,205 @@
+1
+00:00:00,000 --> 00:00:02,900
+ABC Sdn. Bhd. has a
+31 December 2026 year end.
+
+2
+00:00:02,900 --> 00:00:06,700
+On 1 August 2026, ABC gives Mr Lee an interest-free
+RM120,000 advance from retained earnings.
+
+3
+00:00:06,700 --> 00:00:09,100
+Mr Lee is a director, an executive director employee,
+and holds 40% of ABC.
+
+4
+00:00:09,100 --> 00:00:10,850
+The loan agreement is signed,
+and the board resolution was prepared the day before.
+
+5
+00:00:10,850 --> 00:00:12,307
+The case assumes all Companies Act approvals
+and requirements were satisfied.
+
+6
+00:00:12,307 --> 00:00:19,486
+The tax question is: is this just a loan,
+or does Malaysian tax law still care?
+
+7
+00:00:19,486 --> 00:00:23,589
+Use a three-step test.
+
+8
+00:00:23,589 --> 00:00:27,700
+First, is the borrower
+within the director-loan rule?
+
+9
+00:00:27,700 --> 00:00:36,921
+Mr Lee holds 40%, and under the case assumptions he is
+a qualifying director under the Malaysian tax definition.
+
+10
+00:00:36,921 --> 00:00:40,600
+Second, where did the money come from?
+
+11
+00:00:40,600 --> 00:00:45,100
+PR 8/2015 says internal funds
+include retained earnings.
+
+12
+00:00:45,100 --> 00:00:49,228
+ABC used retained earnings entirely.
+
+13
+00:00:49,228 --> 00:00:52,700
+Third, was interest charged?
+
+14
+00:00:52,700 --> 00:00:54,100
+No.
+
+15
+00:00:54,100 --> 00:01:01,535
+For this case, section 140B
+deems interest income to the company.
+
+16
+00:01:01,535 --> 00:01:04,400
+Now the calculation.
+
+17
+00:01:04,400 --> 00:01:09,900
+Illustrative ALR: 5% —
+actual monthly BNM rates must be used.
+
+18
+00:01:09,900 --> 00:01:13,842
+This is a hypothetical educational case,
+not a completed actual tax computation.
+
+19
+00:01:13,842 --> 00:01:19,996
+PR 8/2015 uses one-twelfth times
+the month-end balance times the rate.
+
+20
+00:01:19,996 --> 00:01:24,200
+For August to October,
+the balance is RM120,000.
+
+21
+00:01:24,200 --> 00:01:30,900
+Using the illustrative ALR: RM120,000 x
+Illustrative ALR: 5% —
+
+22
+00:01:30,900 --> 00:01:36,405
+actual monthly BNM rates must be used
+x 1/12 x 3 equals RM1,500.
+
+23
+00:01:36,405 --> 00:01:40,600
+Mr Lee repays RM20,000 on 15 November,
+before month end.
+
+24
+00:01:40,600 --> 00:01:44,800
+November and December
+therefore use RM100,000.
+
+25
+00:01:44,800 --> 00:01:49,900
+Using the illustrative ALR: RM100,000 x
+Illustrative ALR: 5% —
+
+26
+00:01:49,900 --> 00:01:52,814
+actual monthly BNM rates must be used
+x 1/12 x 2 equals RM833.33.
+
+27
+00:01:52,814 --> 00:01:56,500
+The total illustrative deemed interest
+is RM2,333.33.
+
+28
+00:01:56,500 --> 00:02:00,000
+The repayment affects later months only because the rule
+uses each calendar month-end balance
+
+29
+00:02:00,000 --> 00:02:03,070
+after repayments and new advances in that month.
+
+30
+00:02:03,070 --> 00:02:08,900
+For ABC, keep the board resolution, loan agreement,
+bank records, and monthly loan schedule.
+
+31
+00:02:08,900 --> 00:02:16,403
+If section 140B applies, include the deemed interest
+in ABC's YA 2026 company tax computation.
+
+32
+00:02:16,403 --> 00:02:23,400
+Because the advance came from internal funds, no loan-interest
+perquisite is taxed on Mr Lee in this base case.
+
+33
+00:02:23,400 --> 00:02:26,000
+If the facts changed,
+the answer could change.
+
+34
+00:02:26,000 --> 00:02:31,400
+Payroll reporting is relevant in the external-fund variation
+where a taxable employment perquisite arises.
+
+35
+00:02:31,400 --> 00:02:33,600
+There is no waiver in the base case.
+
+36
+00:02:33,600 --> 00:02:36,915
+If an employment-related loan were later waived,
+the waived amount could be taxable in the year of waiver.
+
+37
+00:02:36,915 --> 00:02:42,000
+Reporting follows the classification: company-side deemed interest
+goes into ABC's tax workpapers and return.
+
+38
+00:02:42,000 --> 00:02:45,800
+The compliance message is TRACE,
+a presenter-created checklist:
+
+39
+00:02:45,800 --> 00:02:48,000
+Trace the funds.
+Review the borrower.
+
+40
+00:02:48,000 --> 00:02:51,000
+Apply the monthly calculation.
+Confirm employee-side issues.
+
+41
+00:02:51,000 --> 00:02:53,000
+Evidence the reporting.
+
+42
+00:02:53,000 --> 00:02:56,300
+This script used AI assistance for structure,
+drafting and visual planning.
+
+43
+00:02:56,300 --> 00:02:59,477
+The final source frame lists
+the official HASiL rulings used.
