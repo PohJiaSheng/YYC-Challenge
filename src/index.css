@@ -1253,16 +1253,6 @@ h1 {
   padding: 36px 66px;
 }
 
-.final-month-balance {
-  bottom: 88px;
-  color: #667085;
-  font-size: 30px;
-  font-weight: 800;
-  position: absolute;
-  text-align: center;
-  width: 100%;
-}
-
 .final-repayment-row {
   align-items: center;
   display: grid;
@@ -1398,26 +1388,14 @@ h1 {
   font-size: 36px;
 }
 
-.final-trace-note {
-  background: #fff7e8;
-  border: 2px solid #e6c78f;
-  border-radius: 8px;
-  color: #6b4f1f;
-  font-size: 28px;
-  font-weight: 850;
-  padding: 18px 24px;
-  position: absolute;
-  right: 0;
-  top: 28px;
-}
-
 .final-trace-list {
   display: grid;
-  gap: 16px;
-  left: 0;
+  gap: 15px;
+  left: 50%;
   position: absolute;
-  top: 110px;
-  width: 780px;
+  top: 96px;
+  transform-origin: center top;
+  width: 920px;
 }
 
 .final-trace-item {
@@ -1426,27 +1404,67 @@ h1 {
   border: 2px solid #d7dbe0;
   border-radius: 8px;
   display: flex;
-  gap: 22px;
-  padding: 20px 26px;
+  gap: 28px;
+  min-height: 82px;
+  padding: 20px 30px;
 }
 
 .final-trace-item strong {
-  font-size: 34px;
+  color: #18212f;
+  font-size: 36px;
   font-weight: 850;
+  line-height: 1.1;
 }
 
 .final-closing {
-  background: #1f8a70;
+  background: #ffffff;
+  border: 2px solid #b8dcd4;
   border-radius: 8px;
-  color: #ffffff;
-  font-size: 42px;
+  box-shadow: 0 24px 58px rgba(24, 33, 47, 0.08);
+  color: #18212f;
+  font-size: 38px;
   font-weight: 850;
   line-height: 1.16;
-  padding: 36px 42px;
+  padding: 38px 44px;
   position: absolute;
   right: 0;
-  top: 205px;
-  width: 760px;
+  top: 118px;
+  width: 880px;
+}
+
+.final-closing strong {
+  display: block;
+  font-size: 44px;
+  font-weight: 850;
+  line-height: 1.12;
+}
+
+.final-closing-points {
+  display: grid;
+  gap: 14px;
+  margin-top: 30px;
+}
+
+.final-closing-points span {
+  align-items: center;
+  background: #e8f3f0;
+  border-radius: 8px;
+  color: #18212f;
+  display: flex;
+  font-size: 34px;
+  font-weight: 850;
+  min-height: 64px;
+  padding: 14px 22px;
+}
+
+.final-trace-heading-accent {
+  background: #1f8a70;
+  border-radius: 999px;
+  height: 8px;
+  left: 0;
+  position: absolute;
+  top: 48px;
+  width: 190px;
 }
 
 .final-ai {

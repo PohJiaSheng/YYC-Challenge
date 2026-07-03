@@ -144,16 +144,4 @@ should confirm word-to-scene sync before final rendering.
 - Narration start time: 00:02:22.000
 - Narration end time: 00:02:51.861
 - Duration: 29.861 seconds
-- Corresponding script text: "My compliance checklist is TRACE: T: Trace the funds. R: Review the borrower. A: Apply the monthly calculation. C: Confirm employee-side issues. E: Evidence and report the treatment. A director's loan may look simple, but its tax result depends on who borrowed, where the money came from, and the balance at each month end. AI assisted with the structure and visual planning. The tax conclusions were checked against the official HASiL public rulings shown on screen."
-- Recommended visual hold time: 29.9 seconds
-- Recommended transition time: 0.0 seconds
-
-Final source-frame instruction: the final source frame can remain visible for
-4 to 5 seconds. Recommended source-frame window: 00:02:46.861 to 00:02:51.861,
-with the AI disclosure appearing immediately before or alongside the source
-frame.
-
-Calculation hold instruction: calculation visuals must keep the full label
-"Illustrative ALR: 5% — actual monthly BNM rates must be used." visible even
-though the narration says "illustrative Average Lending Rate of five percent"
-and then explains that actual monthly Bank Negara Malaysia rates must be used.
+- Corresponding script text: "My compliance checklist is TRACE: T: Trace the funds. R: Review the borrower. A: Apply the monthly calculation. C: Confirm employee-side issues. E: Evidence and report the treatment. A director's loan may look simple, but its tax result depends on who borrowed, where the money came from, and the balance at each month end.

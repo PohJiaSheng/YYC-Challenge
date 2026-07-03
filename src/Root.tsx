@@ -2,7 +2,9 @@ import "./index.css";
 import { Composition } from "remotion";
 import { MyComposition } from "./Composition";
 import { FinalComposition } from "./Final";
+import { FinalV3Composition, FinalV3DebugComposition } from "./FinalV3";
 import { PrototypeComposition } from "./Prototype";
+import { verifiedDurationInFrames } from "./timingV3Verified";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -27,6 +29,22 @@ export const RemotionRoot: React.FC = () => {
         id="YYCFinal"
         component={FinalComposition}
         durationInFrames={5156}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="YYCFinalV3"
+        component={FinalV3Composition}
+        durationInFrames={verifiedDurationInFrames}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="YYCFinalV3Debug"
+        component={FinalV3DebugComposition}
+        durationInFrames={verifiedDurationInFrames}
         fps={30}
         width={1920}
         height={1080}
